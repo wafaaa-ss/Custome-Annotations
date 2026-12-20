@@ -8,6 +8,6 @@ import java.lang.annotation.Target;
 @Retention(RetentionPolicy.RUNTIME)
 @Target(ElementType.FIELD)
 public @interface Display {
-    String label();
+    String label() default "";
     boolean uppercase() default false;
 }
